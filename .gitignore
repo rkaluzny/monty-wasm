@@ -1,0 +1,14 @@
+# Generated WASM artifacts for this engine.
+# These are uploaded as GitHub Release assets, not committed to this repository.
+engine.js
+monty.js
+monty_bg.wasm
+monty.d.ts
+monty_bg.wasm.d.ts
+policy.network.zst
+value.network.zst
+
+# Local build scratch files
+*.part
+*.tmp
+__pycache__/
